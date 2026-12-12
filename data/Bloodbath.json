@@ -1,0 +1,18 @@
+{
+    "id": 10565740,
+    "name": "Bloodbath",
+    "author": "Riot",
+    "creators": ["Riot", "and more"],
+    "verifier": "knobbelboy",
+    "verification": "https://www.youtube.com/watch?v=twTw4fjT0ik",
+    "percentToQualify": "100",
+    "password": "No Coppy",
+    "records": [
+{
+            "user": "HilloreeeClintin",
+            "link": "https://www.youtube.com/watch?v=t11uJkQsR9Y",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
