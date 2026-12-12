@@ -3,4 +3,25 @@
         "role": "owner",
         "name": "List Owner",
         "link": "https://www.youtube.com/@HilloreeeClintin"
+    },
+    {
+        "role": "admin",
+        "name": "List Admin",
+        "link": "https://www.youtube.com/@HilloreeeClintin"
+    },
+    {
+        "role": "helper",
+        "name": "List Helper",
+        "link": "https://www.youtube.com/@HilloreeeClintin"
+    },
+    {
+        "role": "trial",
+        "name": "Trial List Helper",
+        "link": "https://www.youtube.com/@HilloreeeClintin"
+    },
+    {
+        "role": "dev",
+        "name": "List Coder",
+        "link": "https://www.youtube.com/@HilloreeeClintin"
     }
+]
